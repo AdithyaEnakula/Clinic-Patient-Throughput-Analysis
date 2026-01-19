@@ -13,7 +13,7 @@ Patient feedback indicated extreme dissatisfaction with morning appointment dela
 ---
 
 ### **Visual Diagnosis (Temporal Heatmap)**
-![Dashboard Screenshot](Clininc Dashboard.png)
+![Dashboard Screenshot](Clininc%20Dashboard.PNG)
 
 ---
 
